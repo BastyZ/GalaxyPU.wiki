@@ -7,12 +7,12 @@ Columnas útiles para el proyecto
 ***
 
 ## Columnas de Gaia
-###solution_id :
+### solution_id :
 Solution Identifier (long)
 
 All Gaia data processed by the Data Processing and Analysis Consortium comes tagged with a solution identifier. This is a numeric field attached to each table row that can be used to unequivocally identify the version of all the subsystems that where used in the generation of the data as well as the input data used. It is mainly for internal DPAC use but is included in the published data releases to enable end users to examine the provenance of processed data products. To decode a given solution ID visit https://gaia.esac.esa.int/decoder/solnDecoder.jsp 
 
-###designation :
+### designation :
 Unique source designation (unique across all Data Releases) (string)
 
 A source designation, unique across all Gaia Data Releases, that is constructed from the prefix “Gaia DRx ” followed by a string of digits corresponding to source_id (3 space–separated words in total). Note that the integer source identifier source_id is not guaranteed to be unique across Data Releases; moreover it is not guaranteed that the same astronomical source will always have the same source_id in different Data Releases. Hence the only safe way to compare source records between different Data Releases in general is to check the records of proximal source(s) in the same small part of the sky. 
